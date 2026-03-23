@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>OBS 單行即時字幕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="control-panel">
+        <div class="row">
+            <label>麥克風：</label>
+            <select id="mic-select"><option>讀取中...</option></select>
+            <div id="vu-meter"><div id="vu-bar"></div></div>
+        </div>
+        <div class="row">
+            <select id="lang-select">
+                <option value="zh-TW">繁體中文 (台灣)</option>
+                <option value="en-US">English (US)</option>
+                <option value="nan-Hant-TW">閩南語 (台語)</option>
+            </select>
+            <button id="start-btn" class="btn-start">開始</button>
+            <button id="stop-btn" class="btn-stop" disabled>停止</button>
+            <button id="export-btn">匯出</button>
+            <button id="clear-btn">清除</button>
+        </div>
+    </div>
+
+    <div id="subtitle-container">
+        <div id="display-area"></div>
+        <div id="interim-area" class="interim"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

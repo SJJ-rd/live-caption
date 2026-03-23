@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #00ff00; /* 綠幕 */
+    font-family: "Microsoft JhengHei", sans-serif;
+    overflow: hidden;
+}
+
+.control-panel {
+    background: rgba(30, 30, 30, 0.9);
+    padding: 10px;
+    position: fixed;
+    top: 0; width: 100%; z-index: 100;
+    color: white; display: flex; flex-direction: column; align-items: center;
+}
+
+.row { display: flex; gap: 10px; margin-bottom: 5px; align-items: center; }
+
+#vu-meter { width: 100px; height: 8px; background: #222; border-radius: 4px; overflow: hidden; }
+#vu-bar { width: 0%; height: 100%; background: #28a745; transition: width 0.1s; }
+
+#subtitle-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* 靠下顯示 */
+    align-items: center;
+    padding-bottom: 80px;
+}
+
+/* 只保留一行的樣式 */
+#display-area {
+    width: 90%;
+    text-align: center;
+    color: white;
+    font-size: 4rem; /* 單行可以大一點 */
+    font-weight: bold;
+    min-height: 1.2em;
+    /* 強力描邊 */
+    text-shadow: 4px 4px 0 #000, -4px -4px 0 #000, 4px -4px 0 #000, -4px 4px 0 #000, 0 0 10px rgba(0,0,0,1);
+}
+
+#interim-area {
+    width: 90%;
+    text-align: center;
+    color: #ffd700; /* 辨識中用金色 */
+    font-size: 3rem;
+    font-style: italic;
+    min-height: 1.2em;
+    text-shadow: 2px 2px 4px #000;
+}
+
+button, select { padding: 5px 10px; border-radius: 4px; cursor: pointer; }
+.btn-start { background: #28a745; color: white; }
+.btn-stop { background: #dc3545; color: white; }
